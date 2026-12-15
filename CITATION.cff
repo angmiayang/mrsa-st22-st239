@@ -6,6 +6,7 @@ authors:
   - family-names: Ang
     given-names: Mia Yang
     affiliation: Sunway University, Malaysia
+repository-code: "https://github.com/angmiayang/mrsa-st22-st239"
 license: [MIT, CC-BY-4.0]
 version: "1.0"
 date-released: 2026-12-15
