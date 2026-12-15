@@ -1,0 +1,4 @@
+lineage	analysis	iterations	seed	metric	median	q025	q975	minimum	maximum
+ST239	repeated_20_singapore_5_thailand	10000	20260716	malaysian_genomes_with_singapore_nearest_external	28.0	28.0	28.0	28	28
+ST239	repeated_20_singapore_5_thailand	10000	20260716	malaysian_genomes_with_thailand_nearest_external	0.0	0.0	0.0	0	0
+ST239	repeated_20_singapore_5_thailand	10000	20260716	median_nearest_external_snp_distance	93.0	93.0	98.0	93.0	105.0

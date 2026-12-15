@@ -1,0 +1,5 @@
+cohort	lineage	assemblies	pairs	median_SNPs
+Full cohort	ST22	71	2485	33
+Full cohort	ST239	28	378	122.5
+Overlap-excluded cohort	ST22	67	2211	33
+Overlap-excluded cohort	ST239	17	136	120

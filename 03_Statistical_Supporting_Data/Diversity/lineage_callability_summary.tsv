@@ -1,0 +1,3 @@
+lineage	genomes	pairs	core_alignment_sites	union_recombination_masked_sites	unmasked_core_sites	gubbins_filtered_polymorphic_sites	reconstructed_variable_sites	reconstructed_alignment_exact_match	callable_sites_min	callable_sites_q1	callable_sites_median	callable_sites_q3	callable_sites_max	snps_per_million_min	snps_per_million_q1	snps_per_million_median	snps_per_million_q3	snps_per_million_max
+ST22	71	2485	2408775	96	2408679	597	597	True	2408558.0	2408561.0	2408562.0	2408563.0	2408567.0	0.0	11.625188961218784	13.701121249940837	16.607399011444574	31.13892486011357
+ST239	28	378	2153160	11357	2141803	1043	1034	False	2141488.0	2141594.0	2141599.0	2141602.0	2141612.0	0.0	37.82226849095137	57.20264375767232	74.47713880990804	116.2677220725165

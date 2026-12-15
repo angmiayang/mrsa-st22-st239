@@ -1,0 +1,140 @@
+Figure 3: summary display only. No confidence intervals or inferential tests.
+aggregate_counts.tsv SHA256 3f47a8e7615284202ad956c29de7d87eaec94f5fe6ab013beb2bbf1a0ff29438
+input_qc.json SHA256 7b89259fa83e4d9871f477aa7550ba7766a3aeb8784a5113010883505d20bdfd
+evidence_ledger.tsv SHA256 b289c7f28cc645ac6b29c41ec000d4026ec2a9e807480f2edc60cfc71360e3ca
+/System/Library/Fonts/Supplemental/Arial.ttf
+/System/Library/Fonts/Supplemental/Arial Bold.ttf
+4015 x 3212 at 600 dpi
+       n median    q1    q3
+ST22  71    513 497.5 549.5
+ST239 28    771 737.5 789.0
+              mode omitted_project frequency_class project_support n_ST22
+7         assembly                           cloud             all     71
+8         assembly                           shell             all     71
+9         assembly                       soft-core             all     71
+12        assembly                             all             all     71
+24   equal_project                             all             all     71
+204           omit     PRJNA722830             all             all     10
+2041          omit     PRJNA722830             all             all     10
+180           omit     PRJNA503680             all             all     71
+264           omit     PRJNA865054             all             all     71
+60            omit      PRJEB83124             all             all     71
+324           omit     PRJNA865063             all             all     71
+300           omit     PRJNA865058             all             all     71
+288           omit     PRJNA865056             all             all     71
+348           omit     PRJNA865066             all             all     71
+360           omit     PRJNA865068             all             all     71
+252           omit     PRJNA865052             all             all     71
+120           omit    PRJNA1313314             all             all     70
+372           omit     PRJNA865069             all             all     70
+84            omit    PRJNA1131951             all             all     70
+36            omit       PRJEB2173             all             all     71
+132           omit     PRJNA175857             all             all     71
+312           omit     PRJNA865060             all             all     71
+216           omit     PRJNA826354             all             all     70
+168           omit     PRJNA427245             all             all     70
+72            omit    PRJNA1103954             all             all     71
+228           omit     PRJNA826357             all             all     70
+96            omit    PRJNA1307276             all             all     69
+144           omit     PRJNA175859             all             all     71
+48            omit      PRJEB45966             all             all     71
+276           omit     PRJNA865055             all             all     71
+108           omit    PRJNA1312256             all             all     70
+156           omit     PRJNA257767             all             all     71
+240           omit     PRJNA826367             all             all     70
+336           omit     PRJNA865065             all             all     71
+192           omit      PRJNA65467             all             all     71
+     projects_ST22     mean_ST22 n_ST239 projects_ST239    mean_ST239
+7               10   7.126760563      28             20  39.928571429
+8               10 374.732394366      28             20 581.750000000
+9               10 135.943661972      28             20 135.392857143
+12              10 517.802816901      28             20 757.071428571
+24              10 551.218852459      28             20 748.755000000
+204              9 555.100000000      26             19 755.653846154
+2041             9 555.100000000      26             19 755.653846154
+180             10 517.802816901      23             19 749.565217391
+264             10 517.802816901      27             19 753.333333333
+60              10 517.802816901      26             19 754.923076923
+324             10 517.802816901      27             19 754.962962963
+300             10 517.802816901      27             19 755.148148148
+288             10 517.802816901      27             19 755.888888889
+348             10 517.802816901      27             19 756.296296296
+360             10 517.802816901      27             19 756.592592593
+252             10 517.802816901      27             19 756.629629630
+120              9 518.000000000      28             20 757.071428571
+372              9 517.914285714      28             20 757.071428571
+84               9 517.800000000      28             20 757.071428571
+36              10 517.802816901      27             19 757.148148148
+132             10 517.802816901      27             19 757.148148148
+312             10 517.802816901      27             19 757.296296296
+216              9 517.571428571      28             20 757.071428571
+168              9 517.185714286      28             20 757.071428571
+72              10 517.802816901      27             19 757.703703704
+228              9 517.014285714      28             20 757.071428571
+96               9 516.855072464      28             20 757.071428571
+144             10 517.802816901      27             19 758.111111111
+48              10 517.802816901      25             19 758.160000000
+276             10 517.802816901      27             19 758.259259259
+108              9 516.485714286      28             20 757.071428571
+156             10 517.802816901      27             19 758.555555556
+240              9 516.057142857      28             20 757.071428571
+336             10 517.802816901      27             19 760.851851852
+192             10 517.802816901      27             19 768.037037037
+     ST239_minus_ST22
+7        32.801810865
+8       207.017605634
+9        -0.550804829
+12      239.268611670
+24      197.536147541
+204     200.553846154
+2041    200.553846154
+180     231.762400490
+264     235.530516432
+60      237.120260022
+324     237.160146062
+300     237.345331247
+288     238.086071987
+348     238.493479395
+360     238.789775691
+252     238.826812728
+120     239.071428571
+372     239.157142857
+84      239.271428571
+36      239.345331247
+132     239.345331247
+312     239.493479395
+216     239.500000000
+168     239.885714286
+72      239.900886802
+228     240.057142857
+96      240.216356108
+144     240.308294210
+48      240.357183099
+276     240.456442358
+108     240.585714286
+156     240.752738654
+240     241.014285714
+336     243.049034950
+192     250.234220136
+R version 4.6.2 (2026-10-29)
+Platform: aarch64-apple-darwin27.0.0
+Running under: macOS Golden Gate 27.2.1
+
+Matrix products: default
+BLAS:   /opt/homebrew/Cellar/openblas/0.3.34/lib/libopenblasp-r0.3.34.dylib 
+LAPACK: /opt/homebrew/Cellar/r/4.6.2/lib/R/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: Asia/Kuala_Lumpur
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.2    cli_3.6.6         ragg_1.5.2        jsonlite_2.0.0   
+ [5] digest_0.6.39     textshaping_1.0.5 lifecycle_1.0.5   rlang_1.3.0      
+ [9] systemfonts_1.3.2 png_0.1-9        

@@ -1,0 +1,7 @@
+id	observation	evidence	filter_or_scenario	qualification
+AD-A1	Full mean non-core gap +239.268611670 clusters/assembly	aggregate_counts.tsv	assembly / all / all	71 ST22; 28 ST239; arithmetic mean difference not median difference
+AD-A2	Cloud +32.801810865; shell +207.017605634; soft-core -0.550804829 clusters/assembly	aggregate_counts.tsv	assembly / cloud,shell,soft-core / all	Full-archive pooled classes; additive signed contributions
+AD-A3	Medians 513 and 771; IQRs 497.5–549.5 and 737.5–789	input_qc.json	count_distributions	Separately retained and reproduced; not decomposed
+AD-B1	Fixed two-or-more-project component +238.536720322; one-project component +0.731891348 clusters/assembly	aggregate_counts.tsv	assembly / all / by project support	Within-lineage support as defined in the full archive; not independent replication
+AD-B2	Equal-project +197.536147541; dominant-project omission +200.553846154; all omissions +200.553846154 to +250.234220136 clusters/assembly	aggregate_counts.tsv	all / all by weighting or omission	29 joint-ID omissions; only one mixed project; range not CI
+AD-C1	Two of 30 diagnostic cells reported: 0.059641402 (n=61) and 0.500000000 (n=5)	n50_diagnostics.tsv	reported Spearman midrank coefficients	28 withheld; one QC conflict in singleton; inconclusive as an explanation

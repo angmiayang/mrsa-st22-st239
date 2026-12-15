@@ -1,0 +1,100 @@
+lineage	malaysian_sample	dataset_group	nearest_snp_distance	nearest_countries	nearest_exclusively_malaysian	independent_nearest_snp_distance	independent_nearest_countries	independent_nearest_exclusively_malaysian	nearest_external_snp_distance	nearest_external_countries
+ST22	Malaysia__GCF_018678095.1__SauR47	HSNZ–Terengganu cohort	5	Malaysia	True	16	Malaysia	True	42	Singapore
+ST22	Malaysia__GCF_018860225.1__SauR14	HSNZ–Terengganu cohort	5	Malaysia	True	15	Malaysia	True	41	Singapore
+ST22	Malaysia__GCF_018860235.1__SauR46	HSNZ–Terengganu cohort	2	Malaysia	True	21	Malaysia	True	47	Singapore
+ST22	Malaysia__GCF_018967115.1__SauR49	HSNZ–Terengganu cohort	0	Malaysia	True	18	Malaysia	True	44	Singapore
+ST22	Malaysia__GCF_018967145.1__SauR77	HSNZ–Terengganu cohort	1	Malaysia	True	17	Malaysia	True	43	Singapore
+ST22	Malaysia__GCF_018967155.1__SauR53	HSNZ–Terengganu cohort	0	Malaysia	True	18	Malaysia	True	44	Singapore
+ST22	Malaysia__GCF_018967165.1__SauR82	HSNZ–Terengganu cohort	0	Malaysia	True	15	Malaysia	True	41	Singapore
+ST22	Malaysia__GCF_018967175.1__SauR66	HSNZ–Terengganu cohort	1	Malaysia	True	16	Malaysia	True	42	Singapore
+ST22	Malaysia__GCF_018967185.1__SauR81	HSNZ–Terengganu cohort	0	Malaysia	True	15	Malaysia	True	41	Singapore
+ST22	Malaysia__GCF_018967245.1__SauR83	HSNZ–Terengganu cohort	7	Malaysia	True	21	Malaysia	True	47	Singapore
+ST22	Malaysia__GCF_018967265.1__SauR105	HSNZ–Terengganu cohort	2	Malaysia	True	19	Malaysia	True	45	Singapore
+ST22	Malaysia__GCF_018967285.1__SauR106	HSNZ–Terengganu cohort	2	Malaysia	True	18	Malaysia	True	44	Singapore
+ST22	Malaysia__GCF_018967295.1__SauR84	HSNZ–Terengganu cohort	1	Malaysia	True	21	Malaysia	True	47	Singapore
+ST22	Malaysia__GCF_018967325.1__SauR93	HSNZ–Terengganu cohort	2	Malaysia	True	17	Malaysia	True	43	Singapore
+ST22	Malaysia__GCF_018967345.1__SauR92	HSNZ–Terengganu cohort	2	Malaysia	True	16	Malaysia	True	42	Singapore
+ST22	Malaysia__GCF_018967355.1__SauR91	HSNZ–Terengganu cohort	7	Malaysia	True	22	Malaysia	True	48	Singapore
+ST22	Malaysia__GCF_018967385.1__SauR86	HSNZ–Terengganu cohort	10	Malaysia	True	10	Malaysia	True	40	Singapore
+ST22	Malaysia__GCF_018967405.1__SauR133	HSNZ–Terengganu cohort	0	Malaysia	True	19	Malaysia	True	45	Singapore
+ST22	Malaysia__GCF_018967425.1__SauR142	HSNZ–Terengganu cohort	0	Malaysia	True	19	Malaysia	True	45	Singapore
+ST22	Malaysia__GCF_018967445.1__SauR143	HSNZ–Terengganu cohort	0	Malaysia	True	20	Malaysia	True	46	Singapore
+ST22	Malaysia__GCF_018967465.1__SauR144	HSNZ–Terengganu cohort	0	Malaysia	True	20	Malaysia	True	46	Singapore
+ST22	Malaysia__GCF_018967485.1__SauR157	HSNZ–Terengganu cohort	2	Malaysia	True	24	Malaysia	True	50	Singapore
+ST22	Malaysia__GCF_018967505.1__SauR165	HSNZ–Terengganu cohort	7	Malaysia	True	23	Malaysia	True	49	Singapore
+ST22	Malaysia__GCF_018967545.1__SauR171	HSNZ–Terengganu cohort	2	Malaysia	True	24	Malaysia	True	50	Singapore
+ST22	Malaysia__GCF_018967565.1__SauR181	HSNZ–Terengganu cohort	9	Malaysia	True	20	Malaysia	True	46	Singapore
+ST22	Malaysia__GCF_018967585.1__SauR176	HSNZ–Terengganu cohort	3	Malaysia	True	20	Malaysia	True	46	Singapore
+ST22	Malaysia__GCF_018986415.1__SauR74	HSNZ–Terengganu cohort	0	Malaysia	True	20	Malaysia	True	46	Singapore
+ST22	Malaysia__GCF_018986455.1__SauR88	HSNZ–Terengganu cohort	1	Malaysia	True	19	Malaysia	True	45	Singapore
+ST22	Malaysia__GCF_018986495.1__SauR103	HSNZ–Terengganu cohort	0	Malaysia	True	16	Malaysia	True	42	Singapore
+ST22	Malaysia__GCF_018986515.1__SauR118	HSNZ–Terengganu cohort	17	Malaysia	True	27	Malaysia	True	53	Singapore
+ST22	Malaysia__GCF_018986535.1__SauR42	HSNZ–Terengganu cohort	2	Malaysia	True	16	Malaysia	True	42	Singapore
+ST22	Malaysia__GCF_018986675.1__SauR85	HSNZ–Terengganu cohort	1	Malaysia	True	21	Malaysia	True	47	Singapore
+ST22	Malaysia__GCF_019880665.1__SauR58	HSNZ–Terengganu cohort	18	Malaysia	True	18	Malaysia	True	44	Singapore
+ST22	Malaysia__GCF_020166135.1__SauR60	HSNZ–Terengganu cohort	13	Malaysia	True	13	Malaysia	True	39	Singapore
+ST22	Malaysia__GCF_020166155.1__SauR206	HSNZ–Terengganu cohort	1	Malaysia	True	23	Malaysia	True	49	Singapore
+ST22	Malaysia__GCF_020166175.1__SauR204	HSNZ–Terengganu cohort	3	Malaysia	True	23	Malaysia	True	49	Singapore
+ST22	Malaysia__GCF_020166185.1__SauR192	HSNZ–Terengganu cohort	19	Malaysia	True	19	Malaysia	True	45	Singapore
+ST22	Malaysia__GCF_020166195.1__SauR78	HSNZ–Terengganu cohort	0	Malaysia	True	16	Malaysia	True	42	Singapore
+ST22	Malaysia__GCF_020166235.1__SauR235	HSNZ–Terengganu cohort	1	Malaysia	True	24	Malaysia	True	50	Singapore
+ST22	Malaysia__GCF_020166255.1__SauR225	HSNZ–Terengganu cohort	4	Malaysia	True	22	Malaysia	True	48	Singapore
+ST22	Malaysia__GCF_020166275.1__SauR268	HSNZ–Terengganu cohort	4	Malaysia	True	23	Malaysia	True	49	Singapore
+ST22	Malaysia__GCF_020166295.1__SauR63	HSNZ–Terengganu cohort	4	Malaysia	True	21	Malaysia	True	47	Singapore
+ST22	Malaysia__GCF_020166315.1__SauR222	HSNZ–Terengganu cohort	11	Malaysia	True	28	Malaysia	True	54	Singapore
+ST22	Malaysia__GCF_020297045.1__SauR73	HSNZ–Terengganu cohort	0	Malaysia	True	20	Malaysia	True	46	Singapore
+ST22	Malaysia__GCF_020297085.1__SauR72	HSNZ–Terengganu cohort	20	Malaysia	True	21	Malaysia	True	47	Singapore
+ST22	Malaysia__GCF_020297105.1__SauR69	HSNZ–Terengganu cohort	4	Malaysia	True	22	Malaysia	True	48	Singapore
+ST22	Malaysia__GCF_020297115.1__SauR57	HSNZ–Terengganu cohort	1	Malaysia	True	18	Malaysia	True	44	Singapore
+ST22	Malaysia__GCF_020297145.1__SauR211	HSNZ–Terengganu cohort	37	Malaysia	True	37	Malaysia	True	63	Singapore
+ST22	Malaysia__GCF_020297165.1__SauR224	HSNZ–Terengganu cohort	17	Malaysia	True	28	Malaysia	True	54	Singapore
+ST22	Malaysia__GCF_020297225.1__SauR266	HSNZ–Terengganu cohort	27	Malaysia	True	27	Malaysia	True	53	Singapore
+ST22	Malaysia__GCF_020297325.1__SauR210	HSNZ–Terengganu cohort	16	Malaysia	True	29	Malaysia	True	55	Singapore
+ST22	Malaysia__GCF_020310065.1__SauR23	HSNZ–Terengganu cohort	16	Malaysia	True	22	Malaysia	True	48	Singapore
+ST22	Malaysia__GCF_022347415.1__SauR200	HSNZ–Terengganu cohort	2	Malaysia	True	22	Malaysia	True	48	Singapore
+ST22	Malaysia__GCF_022347445.1__SauR203	HSNZ–Terengganu cohort	2	Malaysia	True	22	Malaysia	True	48	Singapore
+ST22	Malaysia__GCF_022347495.1__SauR269	HSNZ–Terengganu cohort	4	Malaysia	True	25	Malaysia	True	51	Singapore
+ST22	Malaysia__GCF_022347515.1__SauR265	HSNZ–Terengganu cohort	16	Malaysia	True	33	Malaysia	True	59	Singapore
+ST22	Malaysia__GCF_022347605.1__SauR263	HSNZ–Terengganu cohort	22	Malaysia	True	27	Malaysia	True	53	Singapore
+ST22	Malaysia__GCF_025246565.1__SauR260	HSNZ–Terengganu cohort	12	Malaysia	True	25	Malaysia	True	51	Singapore
+ST22	Malaysia__GCF_025246585.1__SauR241	HSNZ–Terengganu cohort	4	Malaysia	True	24	Malaysia	True	50	Singapore
+ST22	Malaysia__GCF_025246595.1__SauR216	HSNZ–Terengganu cohort	7	Malaysia	True	27	Malaysia	True	53	Singapore
+ST22	Malaysia__GCF_025246625.1__SauR201	HSNZ–Terengganu cohort	3	Malaysia	True	23	Malaysia	True	49	Singapore
+ST22	UKM__GCF_023508935.1__M191_2017	UKM study cohort	14	Malaysia	True	14	Malaysia	True	50	Singapore
+ST22	UKM__GCF_023508955.1__M080_2017	UKM study cohort	21	Malaysia	True	21	Malaysia	True	47	Singapore
+ST22	UKM__GCF_023508985.1__M181_2017	UKM study cohort	10	Malaysia	True	10	Malaysia	True	48	Singapore
+ST22	UKM__GCF_026157005.1__M031_2013	UKM study cohort	13	Malaysia	True	13	Malaysia	True	36	Singapore
+ST22	UKM__GCF_052659065.1__M223_2021	UKM study cohort	19	Malaysia	True	19	Malaysia	True	55	Singapore
+ST22	UKM__GCF_052659145.1__M99_2021	UKM study cohort	13	Malaysia	True	13	Malaysia	True	67	Singapore
+ST22	UKM__GCF_053878115.1__MRSA_HM4	UKM study cohort	13	Malaysia	True	13	Malaysia	True	68	Singapore
+ST22	UKM__GCF_053878175.1__MRSA_HM52	UKM study cohort	41	Malaysia	True	41	Malaysia	True	67	Singapore
+ST22	Malaysia__GCF_003284745.1__VF434	Other Malaysian public genomes	23	Malaysia	True	23	Malaysia	True	49	Singapore
+ST22	Malaysia__GCF_051235625.1__BA001	UKM study cohort	42	Malaysia	True	42	Malaysia	True	69	Singapore
+ST239	Malaysia__GCF_018986475.1__SauR76	HSNZ–Terengganu cohort	91	Malaysia	True	152	Singapore	False	152	Singapore
+ST239	Malaysia__GCF_020166375.1__SauR65	HSNZ–Terengganu cohort	91	Malaysia	True	149	Singapore	False	149	Singapore
+ST239	UKM__GCF_000312985.1__PPUKM-332-2009	UKM study cohort	43	Malaysia	True	43	Malaysia	True	87	Singapore
+ST239	UKM__GCF_000313005.1__PPUKM-775-2009	UKM study cohort	30	Malaysia	True	30	Malaysia	True	94	Singapore
+ST239	UKM__GCF_027568115.1__M18_2005	UKM study cohort	82	Singapore	False	82	Singapore	False	82	Singapore
+ST239	UKM__GCF_027568155.1__M49_2005	UKM study cohort	106	Singapore	False	106	Singapore	False	106	Singapore
+ST239	UKM__GCF_027568175.1__M57_2005	UKM study cohort	20	Malaysia	True	20	Malaysia	True	60	Singapore
+ST239	UKM__GCF_027568185.1__M222_2009	UKM study cohort	47	Malaysia	True	47	Malaysia	True	91	Singapore
+ST239	UKM__GCF_027568215.1__M797_2009	UKM study cohort	57	Malaysia	True	57	Malaysia	True	71	Singapore
+ST239	UKM__GCF_027568225.1__M801_2009	UKM study cohort	42	Malaysia	True	42	Malaysia	True	86	Singapore
+ST239	UKM__GCF_027568245.1__M829_2009	UKM study cohort	30	Malaysia	True	30	Malaysia	True	96	Singapore
+ST239	UKM__GCF_027568275.1__M020_2013	UKM study cohort	0	Malaysia	True	0	Malaysia	True	102	Singapore
+ST239	UKM__GCF_027568295.1__M022_2013	UKM study cohort	0	Malaysia	True	0	Malaysia	True	102	Singapore
+ST239	UKM__GCF_027568325.1__M001_2013	UKM study cohort	75	Malaysia	True	75	Malaysia	True	104	Singapore
+ST239	UKM__GCF_040187775.1__M20_2005	UKM study cohort	20	Malaysia	True	20	Malaysia	True	64	Singapore
+ST239	Malaysia_additional__GCF_000784385.1__MRSA_PR1	Other Malaysian public genomes	59	Malaysia	True	59	Malaysia	True	120	Singapore
+ST239	Malaysia_additional__GCF_003989645.1__ZS_Z30	Other Malaysian public genomes	48	Malaysia	True	48	Malaysia	True	93	Singapore
+ST239	Malaysia_additional__GCF_003989655.1__ZS_Z37	Other Malaysian public genomes	66	Malaysia	True	66	Malaysia	True	80	Singapore
+ST239	Malaysia_additional__GCF_003989815.1__ZS_Z46	Other Malaysian public genomes	66	Malaysia	True	66	Malaysia	True	80	Singapore
+ST239	Malaysia_additional__GCF_004122975.1__SAZ_1	Other Malaysian public genomes	0	Malaysia	True	0	Malaysia	True	98	Singapore
+ST239	Malaysia_additional__GCF_005116585.1__MRSA_SAZ_10	Other Malaysian public genomes	0	Malaysia	True	0	Malaysia	True	93	Singapore
+ST239	Malaysia__ERZ25080187__ST239	Other Malaysian public genomes	0	Malaysia	True	0	Malaysia	True	98	Singapore
+ST239	Malaysia__ERZ25080192__ST239	Other Malaysian public genomes	0	Malaysia	True	0	Malaysia	True	93	Singapore
+ST239	Malaysia__ERZ4074803__ST239	Other Malaysian public genomes	83	Singapore	False	143	Malaysia	True	83	Singapore
+ST239	Malaysia__ERZ4074813__ST239	Other Malaysian public genomes	7	Malaysia	True	47	Malaysia	True	25	Singapore
+ST239	Malaysia__ERZ4074865__ST239	Other Malaysian public genomes	7	Malaysia	True	46	Malaysia	True	24	Singapore
+ST239	Malaysia__GCA_001237525.1__MAL9	Other Malaysian public genomes	43	Singapore	False	43	Singapore	False	43	Singapore
+ST239	Malaysia__GCA_000787025.1__strain346	Other Malaysian public genomes	53	Malaysia	True	53	Malaysia	True	125	Singapore

@@ -1,0 +1,27 @@
+FigureS1_tree_nodes.tsv MD5 ca3a79f23a527192322663253b7b32f5
+Figure3_heatmap_columns.tsv MD5 8b5666e82ff7744940e0d48892179700
+4015 x 5598 pixels at 600 dpi; 99 matched tips, 495 fractions.
+R version 4.6.2 (2026-10-29)
+Platform: aarch64-apple-darwin27.0.0
+Running under: macOS Golden Gate 27.2.1
+
+Matrix products: default
+BLAS:   /opt/homebrew/Cellar/openblas/0.3.34/lib/libopenblasp-r0.3.34.dylib 
+LAPACK: /opt/homebrew/Cellar/r/4.6.2/lib/R/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: Asia/Kuala_Lumpur
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] png_0.1-9  ragg_1.5.2
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.2    cli_3.6.6         tools_4.6.2       textshaping_1.0.5
+[5] lifecycle_1.0.5   rlang_1.3.0       systemfonts_1.3.2

@@ -1,0 +1,3 @@
+scenario	available_st22	available_st239	n_per_lineage	pairs_per_lineage	draws	finite_ratios	zero_st22_medians	st239_higher	tied	st239_lower	median_st22_snps	q025_st22_snps	q975_st22_snps	median_st239_snps	q025_st239_snps	q975_st239_snps	median_ratio	q025_ratio	q975_ratio
+full_cohort	71	28	10	45	10000	10000	0	10000	0	0	33.0	28.0	43.0	124.0	86.0	163.0	3.7058823529411766	2.4571428571428573	5.200172413793103
+exclude_PRJNA722830	10	26	10	45	10000	10000	0	10000	0	0	53.0	53.0	53.0	114.0	81.0	141.0	2.150943396226415	1.5283018867924532	2.660377358490566

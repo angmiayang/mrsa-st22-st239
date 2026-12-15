@@ -1,0 +1,4 @@
+analysis	cohort	iterations	sample_size_per_lineage	available_st22	available_st239	st22_core_alignment_bp	st239_core_alignment_bp	st22_median_pairwise_snp_median	st22_median_pairwise_snp_q025	st22_median_pairwise_snp_q975	st239_median_pairwise_snp_median	st239_median_pairwise_snp_q025	st239_median_pairwise_snp_q975	st22_median_snps_per_aligned_mb	st239_median_snps_per_aligned_mb	median_st239_to_st22_ratio	ratio_q025	ratio_q975	fraction_iterations_st239_gt_st22
+full_28_vs_28	full_analysis	10000	28	71	28	2408775	2153160	33.0	30.0	37.0	122.5	122.5	122.5	13.7	56.893	3.712	3.311	4.083	1.0
+full_repeated_17_vs_17	full_analysis	10000	17	71	28	2408775	2153160	33.0	29.0	39.0	123.5	106.0	142.0	13.7	57.358	3.706	2.974	4.517	1.0
+nonoverlap_17_vs_17	nonoverlap_2024_analysis	10000	17	67	17	2468960	2122993	33.5	30.0	39.5	120.0	120.0	120.0	13.568	56.524	3.582	3.038	4.0	1.0

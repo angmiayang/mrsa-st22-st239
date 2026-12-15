@@ -1,0 +1,13 @@
+lineage	comparison	n	minimum	q1	median	q3	maximum
+ST22	Malaysia-Malaysia	2485	0	26.0	31	38.0	72
+ST22	Malaysia-Singapore	1349	36	53.0	72	101.0	152
+ST22	Malaysia-Thailand	355	77	94.0	99	103.0	125
+ST22	Singapore-Singapore	171	14	46.0	84	109.5	167
+ST22	Singapore-Thailand	95	65	81.0	97	132.0	165
+ST22	Thailand-Thailand	10	35	50.75	57.0	64.25	70
+ST239	Malaysia-Malaysia	378	0	85.25	127.0	166.0	259
+ST239	Malaysia-Singapore	980	24	102.0	125.0	153.0	268
+ST239	Malaysia-Thailand	1400	82	170.0	189.0	257.0	377
+ST239	Singapore-Singapore	595	0	54.0	72	115.5	235
+ST239	Singapore-Thailand	1750	70	122.0	154.0	218.0	344
+ST239	Thailand-Thailand	1225	0	119.0	195	311.0	430

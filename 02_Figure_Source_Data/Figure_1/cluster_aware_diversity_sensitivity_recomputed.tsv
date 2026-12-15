@@ -1,0 +1,5 @@
+analysis	matrix	single_linkage_threshold_snp	iterations	seed	st22_genomes	st239_genomes	st22_clusters	st239_clusters	equalized_representatives_per_lineage	st22_median_snp_median	st22_median_snp_q025	st22_median_snp_q975	st239_median_snp_median	st239_median_snp_q025	st239_median_snp_q975	median_st239_to_st22_ratio	ratio_q025	ratio_q975	fraction_st239_median_gt_st22
+full_primary_cohort_cluster_aware_equalized	recombination_filtered_core_SNP	0	10000	20260715	71	28	66	25	25	34.0	30.0	37.5	124.0	124.0	124.0	3.647	3.307	4.133	1.0
+full_primary_cohort_cluster_aware_equalized	recombination_filtered_core_SNP	5	10000	20260715	71	28	43	24	24	36.0	32.0	41.0	127.0	127.0	127.0	3.528	3.098	3.969	1.0
+full_primary_cohort_cluster_aware_equalized	recombination_filtered_core_SNP	10	10000	20260715	71	28	34	24	24	39.0	35.0	42.0	127.0	127.0	127.0	3.256	3.024	3.629	1.0
+full_primary_cohort_cluster_aware_equalized	recombination_filtered_core_SNP	25	10000	20260715	71	28	6	23	6	59.0	59.0	62.0	131.0	84.0	199.0	2.22	1.424	3.356	0.9997

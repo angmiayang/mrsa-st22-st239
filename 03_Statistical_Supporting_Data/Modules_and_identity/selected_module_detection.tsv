@@ -1,0 +1,16 @@
+cohort	module_id	associated_lineage	associated_present	associated_total	comparison_lineage	comparison_present	comparison_total
+Primary Malaysian cohort	ST22_M003	ST22	71	71	ST239	0	28
+Primary Malaysian cohort	ST22_M017	ST22	67	71	ST239	4	28
+Primary Malaysian cohort	ST239_M004	ST239	28	28	ST22	0	71
+Primary Malaysian cohort	ST239_M011	ST239	28	28	ST22	0	71
+Primary Malaysian cohort	ST239_M012	ST239	28	28	ST22	1	71
+Prior-study-overlap-excluded sensitivity	ST22_M003	ST22	67	67	ST239	0	17
+Prior-study-overlap-excluded sensitivity	ST22_M017	ST22	64	67	ST239	2	17
+Prior-study-overlap-excluded sensitivity	ST239_M004	ST239	17	17	ST22	0	67
+Prior-study-overlap-excluded sensitivity	ST239_M011	ST239	17	17	ST22	0	67
+Prior-study-overlap-excluded sensitivity	ST239_M012	ST239	17	17	ST22	1	67
+UKM-only source sensitivity	ST22_M003	ST22	8	8	ST239	0	13
+UKM-only source sensitivity	ST22_M017	ST22	6	8	ST239	2	13
+UKM-only source sensitivity	ST239_M004	ST239	13	13	ST22	0	8
+UKM-only source sensitivity	ST239_M011	ST239	13	13	ST22	0	8
+UKM-only source sensitivity	ST239_M012	ST239	13	13	ST22	0	8

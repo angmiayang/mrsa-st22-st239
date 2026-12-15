@@ -1,0 +1,42 @@
+Figure 1 Option C, 10 mm gutter; display checks only.
+render_figure_1_preview.R MD5 be49ae63c96136d4c3631ed2fbd261a5
+Fig2_display_distances.tsv MD5 999a5b4a7be9144e99cb9b183aa861a3
+PH02_fixed10_summary.tsv MD5 1089814f06582f6157527c4b37a0f053
+bioproject_diversity_sensitivity.tsv MD5 99315687cf2864581a40326e21643f78
+cluster_aware_diversity_sensitivity_recomputed.tsv MD5 007b29c9e85dca09f1782cbcf1644088
+Fig1_Core_SNP_Diversity_and_Sampling.png MD5 1f9f8d10ad1a344ec74d947d4e3f7902
+4015 x 3897 at 600 dpi. 8058105 pixels identical, panels a-b.
+Panel c: PH02 full and exclusion, with 3 earlier caps between.
+Panel d: one representative per selected component.
+    n       lo      mid       hi
+1  10 2.457143 3.705882 5.200172
+2  10 2.209302 2.800000 3.555556
+3  12 2.113397 2.670213 3.361855
+4  15 2.357143 2.902439 3.526530
+21 10 1.528302 2.150943 2.660377
+11 25 3.307000 3.647000 4.133000
+22 24 3.098000 3.528000 3.969000
+31 24 3.024000 3.256000 3.629000
+41  6 1.424000 2.220000 3.356000
+R version 4.6.2 (2026-10-29)
+Platform: aarch64-apple-darwin27.0.0
+Running under: macOS Golden Gate 27.2.1
+
+Matrix products: default
+BLAS:   /opt/homebrew/Cellar/openblas/0.3.34/lib/libopenblasp-r0.3.34.dylib 
+LAPACK: /opt/homebrew/Cellar/r/4.6.2/lib/R/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: Asia/Kuala_Lumpur
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.2    cli_3.6.6         ragg_1.5.2        tools_4.6.2      
+[5] textshaping_1.0.5 lifecycle_1.0.5   rlang_1.3.0       systemfonts_1.3.2
+[9] png_0.1-9        

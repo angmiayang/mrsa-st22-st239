@@ -1,0 +1,13 @@
+stage	records_or_genomes	rule
+ENA query inventory	2307	All records returned from 11 country-label queries; 6 queries were non-empty
+Deterministic country-BioProject cap	441	First 50 accession-sorted records per country-BioProject
+Unique local MLST calls	387	Deduplicated local MLST calls recorded by the frozen workflow audit
+Singapore/Thailand ST22 or ST239	110	Local MLST target lineages with materialized FASTA
+Passed severe assembly QC	109	2.5-3.3 Mb, <=300 contigs and N50 >=20 kb
+Confirmed mecA/mecC strict non-Malaysian cohort	109	ABRicate NCBI screen at >=90% identity and >=60% coverage
+Original Malaysian baseline before duplicate resolution	91	One duplicate representation was present
+Frozen Malaysian baseline after duplicate resolution	90	Retained one representation per resolved duplicate
+Expanded Malaysian ST22/ST239 target set	101	Baseline plus 11 unique public additions
+Final mecA-confirmed Malaysian primary	99	Two mecA-negative ST239 context genomes excluded
+Final three-country MRSA cohort	208	Strict non-Malaysian cohort plus 99 Malaysian genomes
+Final phylogeny cohort	208	Materialized and labelled genomes entering regional trees

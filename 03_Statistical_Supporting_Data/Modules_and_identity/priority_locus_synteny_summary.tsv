@@ -1,0 +1,7 @@
+locus_id	lineage	representatives	complete_requested_windows	median_distance_to_contig_end_bp	median_module_content	minimum_module_content
+aminoglycoside_phage_context	ST239	3	0	3074.5		
+beta_lactamase_context	ST22	2	2	806639.0	1.0	1.0
+beta_lactamase_context	ST239	2	2	157018.5	1.0	1.0
+ermC_repL_context	ST22	3	0	1202.0	1.0	1.0
+mec_regulatory_context	ST239	3	0	7355.5	1.0	1.0
+tetM_dfrG_context	ST239	3	3	43865.0	1.0	1.0

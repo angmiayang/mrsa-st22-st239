@@ -1,0 +1,16 @@
+date_basis	country	lineage	assemblies	exact_year	range	missing	conflict	unresolved	first_exact_year	last_exact_year
+frozen_regional	Malaysia	ST22	71	8	61	2	0	0	2013	2023
+frozen_regional	Malaysia	ST239	28	18	2	8	0	0	1996	2013
+frozen_regional	Singapore	ST22	19	17	0	2	0	0	2004	2018
+frozen_regional	Singapore	ST239	35	35	0	0	0	0	1982	2017
+frozen_regional	Thailand	ST22	5	5	0	0	0	0	2015	2017
+frozen_regional	Thailand	ST239	50	50	0	0	0	0	2006	2013
+frozen_regional	Malaysia	All	99	26	63	10	0	0	1996	2023
+frozen_regional	Singapore	All	54	52	0	2	0	0	1982	2018
+frozen_regional	Thailand	All	55	55	0	0	0	0	2006	2017
+retained_primary_original	Malaysia	ST22	71	8	61	2	0	0	2013	2023
+retained_primary_original	Malaysia	ST239	28	20	2	6	0	0	1996	2013
+retained_primary_original	Malaysia	All	99	28	63	8	0	0	1996	2023
+retained_malaysia_curated	Malaysia	ST22	71	70	0	0	1	0	2013	2024
+retained_malaysia_curated	Malaysia	ST239	28	28	0	0	0	0	1996	2016
+retained_malaysia_curated	Malaysia	All	99	98	0	0	1	0	1996	2024

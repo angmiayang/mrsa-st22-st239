@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite them as below. The article citation will be added on publication."
+title: "Sampling and genomic diversity of MRSA ST22 and ST239 in Malaysia: source data and figure scripts"
+type: dataset
+authors:
+  - family-names: Ang
+    given-names: Mia Yang
+    affiliation: Sunway University, Malaysia
+license: [MIT, CC-BY-4.0]
+version: "1.0"
+date-released: 2026-12-15
+keywords:
+  - MRSA
+  - ST22
+  - ST239
+  - Malaysia
+  - Southeast Asia
+  - population genomics

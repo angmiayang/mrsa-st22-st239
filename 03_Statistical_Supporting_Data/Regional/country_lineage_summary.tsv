@@ -1,0 +1,7 @@
+country	lineage	assemblies	project_ids	largest_project_ids	largest_n	largest_pct	unresolved_project_assignments
+Malaysia	ST22	71	10	PRJNA722830	61	85.92	0
+Malaysia	ST239	28	20	PRJNA503680	5	17.86	0
+Singapore	ST22	19	3	PRJEB45966	10	52.63	0
+Singapore	ST239	35	2	PRJEB45966	34	97.14	0
+Thailand	ST22	5	3	PRJEB87845;PRJEB87847	2	40.00	0
+Thailand	ST239	50	2	PRJEB45966	49	98.00	0

@@ -1,0 +1,51 @@
+{
+  "source_sha256": {
+    "00_Data/Processed_Data/Accepted_Pangenome/gene_presence_absence.csv": "ea00bc63d1c7fdab38ffe0db9095e5023bf7ef6e1014a1a73c117dfe6dfb9279",
+    "00_Data/Processed_Data/Cohort_Manifests/primary_manifest_analysis_enriched.tsv": "1fa61e8dd4232e2be32e051fc49c948f243a18828c6b23648f201ef29651f854",
+    "03_Results/MRSA_MODULES/Repertoire/per_genome_gene_counts.tsv": "4ee8f8d78b840dbefa7f1c464457f30d281c8cad590d770a2e06f1bfbae7cd5c",
+    "03_Results/MRSA_QC/BUSCO/busco_per_genome_qc.tsv": "3cc09bd1e6c34d66cc66b05fd74b1a321afeabd7d4be89cad04bffa71e7ab8a2"
+  },
+  "python": "3.9.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "bin_totals": {
+    "core": 2093,
+    "soft-core": 138,
+    "shell": 967,
+    "cloud": 365
+  },
+  "matrix_rows": 3563,
+  "reconciled_assemblies": 99,
+  "count_medians": {
+    "ST22": 513,
+    "ST239": 771.0
+  },
+  "qc_matches": 99,
+  "n50_used": 98,
+  "n50_disagreements": 1,
+  "n50_disagreement_cell_sizes": [
+    1
+  ],
+  "count_distributions": {
+    "ST22": {
+      "n": 71,
+      "median": 513.0,
+      "q1": 497.5,
+      "q3": 549.5
+    },
+    "ST239": {
+      "n": 28,
+      "median": 771.0,
+      "q1": 737.5,
+      "q3": 789.0
+    }
+  },
+  "effect_rows": 372,
+  "diagnostic_rows": 30,
+  "script_sha256": "9a2509979dc1b6897be77659e550c30d20b77f49f6e04d3d9ce7c9809f5a2962",
+  "proof_tests": [
+    "frequency boundaries",
+    "tied rank correlation",
+    "weighting distinction",
+    "exact additive contributions in every scenario"
+  ]
+}
